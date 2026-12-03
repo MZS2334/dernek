@@ -465,7 +465,7 @@ export default function RegistrationForm() {
             >
               <option value="">{t("kayitForm.select")}</option>
               <option value="in-person">{t("kayitForm.participationInPerson")}</option>
-              <option value="online">{t("kayitForm.participationOnline")}</option>
+              <option value="online" disabled>{t("kayitForm.participationOnline")}</option>
             </select>
             {errors.participationType && (
               <p className={errorClass}>{errors.participationType}</p>
